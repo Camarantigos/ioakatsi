@@ -1,0 +1,7 @@
+node_modules/
+dist/
+# WordPress backup and migration-only tools (Calibri/Mistral are licensed Windows fonts: never commit them)
+backup/
+scripts/.venv/
+scripts/fonts/
+__pycache__/

@@ -1,0 +1,27 @@
+{
+  "name": "ioakatsi",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node scripts/prerender.mjs",
+    "preview": "vite preview",
+    "migrate": "scripts/.venv/bin/python -I scripts/migrate.py",
+    "check": "node scripts/check-links.mjs",
+    "test": "node src/markdown.test.ts"
+  },
+  "dependencies": {
+    "@solidjs/router": "^2.0.1",
+    "@solidjs/web": "^2.0.6",
+    "marked": "^18.4.4",
+    "solid-js": "^2.0.6",
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.21",
+    "@solidjs/babel-plugin": "^2.0.5",
+    "@solidjs/vite-plugin": "^3.0.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}
