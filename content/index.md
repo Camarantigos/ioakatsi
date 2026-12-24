@@ -16,4 +16,4 @@ layout: "home"
 <h2 style="text-align: right;"><span style="font-size: 14pt;">Ανεξάρτητα κείμενα:<a href="/a-κοινωνικά-φιλοσοφικά/"> (Α-)Κοινωνικά – Φιλοσοφικά, </a></span><span style="font-size: 14pt;"><a href="/προσωπικά-ψυχολογικά/">Προσωπικά – Ψυχολογικά,</a></span></h2>
 <h2 style="text-align: right;"><span style="font-size: 14pt;"><a href="/εικαστικά/">Εικαστικά, </a> <a href="/λογοτεχνικά/">Λογοτεχνία,  </a><a href="/θεατρικά/">Θέατρο</a>,</span></h2>
 <h1 style="text-align: right;"><span style="font-size: 18pt; color: #003366;"><a style="color: #003366;" href="/τελευταίες-αναρτήσεις-2/">Τελευταίες αναρτήσεις</a></span></h1>
-<p style="text-align: right;"><strong><a href="/uploads/βιογραφικόν.pdf" target="_blank" rel="noopener noreferrer">Βιογραφικόν.</a>   Επικοινωνία</strong>: 6959999233, <a href="mailto:ioakatsi@gmail.com">ioakatsi@gmail.com</a></p>
+
